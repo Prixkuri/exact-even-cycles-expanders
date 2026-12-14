@@ -22,7 +22,7 @@ In all four rows $G$ is a sufficiently large finite simple 2-connected graph of 
 With Git and [Elan](https://github.com/leanprover/elan) installed, run the following in a fresh shell.
 
 ```sh
-git clone --branch v1.0 https://github.com/Prixkuri/exact-even-cycles-expanders.git
+git clone --branch v1.0.1 https://github.com/Prixkuri/exact-even-cycles-expanders.git
 cd exact-even-cycles-expanders
 lake exe cache get
 lake build

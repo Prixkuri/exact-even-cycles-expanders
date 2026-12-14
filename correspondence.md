@@ -2,7 +2,7 @@
 
 **Exact even cycle lengths under edge expansion** · [Checking instructions](README.md)
 
-All line references use [proof revision `42267e551080e1a3872ee55ca04de34c95173c22](https://github.com/Prixkuri/exact-even-cycles-expanders/tree/42267e551080e1a3872ee55ca04de34c95173c22). The two namespaces are `Erdos64.ExpanderExactCycles` and `Erdos64.ExpanderDegreeMoments`. The paper presents a common argument for the different walks. The formal proofs separately treat the uniform and degree-weighted laws.
+All line references use [proof revision `42267e551080e1a3872ee55ca04de34c95173c22`](https://github.com/Prixkuri/exact-even-cycles-expanders/tree/42267e551080e1a3872ee55ca04de34c95173c22). The two namespaces are `Erdos64.ExpanderExactCycles` and `Erdos64.ExpanderDegreeMoments`. The paper presents a common argument for the different walks. The formal proofs separately treat the uniform and degree-weighted laws.
 
 **Direct** means that the conclusion is a formal theorem, after unfolding the linked definitions or specializing parameters. **Combined** indicates where a printed argument assembles several formal estimates or uses a different normalization. **Paper** marks a particular formulation or proof step without a separate matching declaration. In particular the formal proof does not need a general theorem about measurable stationary rooted graphs.
 
